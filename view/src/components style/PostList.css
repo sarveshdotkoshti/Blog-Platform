@@ -1,0 +1,110 @@
+  /* From Uiverse.io by boryanakrasteva */ 
+  .input-container {
+    width: 290px;
+    position: relative;
+    top: 30px;
+    text-align: center;
+    margin-left: 10px
+  }
+  
+  .icon {
+    position: absolute;
+    right: 10px;
+    top: calc(50% + 5px);
+    transform: translateY(calc(-50% - 5px));
+  }
+  
+  .input {
+    width: 100%;
+    height: 40px;
+    padding: 10px;
+    transition: .2s linear;
+    border: 2.5px solid black;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  
+  .input:focus {
+    outline: none;
+    border: 0.5px solid black;
+    box-shadow: -5px -5px 0px rgb(93, 96, 98);
+  }
+  
+  .input-container:hover > .icon {
+    animation: anim 1s linear infinite;
+  }
+  
+  @keyframes anim {
+    0%,
+    100% {
+      transform: translateY(calc(-50% - 5px)) scale(1);
+    }
+  
+    50% {
+      transform: translateY(calc(-50% - 5px)) scale(1.1);
+    }
+  }
+
+  /* css for posts */
+
+  .main-container{
+    width: 70%;
+    position: absolute;
+    top: 0;
+    left: 30%;
+  }
+
+  .post-list{
+    list-style: none;
+    margin-top: 10%;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .post{
+    width: 450px;
+    height: 100px;
+    margin: 10px;
+    padding: 10px;
+    transition: .5s linear;
+    outline: none;
+    box-shadow: -5px -5px 0px rgb(93, 96, 98);
+    border-bottom: 1px solid rgb(62, 64, 66);
+    border-right: 1px solid rgb(62, 64, 66);
+    border-radius: 5px;
+  }
+  
+  .post a{
+    padding: 0;
+    text-decoration: none;
+  }
+
+    /* Even Post Styling */
+  .even-post {
+    background-color: white;
+    color: black;
+  }
+
+  /* Odd Post Styling */
+  .odd-post {
+    background-color: black;
+    color: white;
+  }
+  
+  .post:hover {
+    scale: 1.02;
+  }
+
+  
+@media(max-width:700px) {
+  .main-container{
+      left: 10px;
+      width: 90%;
+  }
+  .post-list{
+    margin-top: 50px;
+  }
+  
+}

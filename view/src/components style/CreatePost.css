@@ -1,0 +1,76 @@
+.form {
+    width: 75%;
+    display: flex;
+    gap: 40px;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    position: absolute;
+    top: 0;
+    margin: 0 auto;
+}
+
+.form h2{
+    margin: 20px 0;
+}
+.title-input {
+    margin-bottom: 10px;
+    width: 90%;
+    padding: 8px;
+    font-size: 16px;
+    outline: none;
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    border: none;
+    border-bottom: 1.5px solid white ;
+}
+
+.textarea {
+    margin-bottom: 10px;
+    padding: 8px;
+    font-size: 16px;
+    height: 100px;
+    resize: none;
+    outline: none;
+    width: 90%;
+    color: rgb(255, 255, 255);
+    background-color: #000000;
+    overflow: hidden;
+}
+
+
+button {
+    /* Variables */
+    --button_radius: 0.75em;
+    --button_color: #e8e8e8;
+    --button_outline_color: rgb(93, 96, 98);
+    width: 150px;
+    font-size: 17px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: var(--button_radius);
+    background: var(--button_outline_color);
+  }
+  
+  .button_top {
+    display: block;
+    box-sizing: border-box;
+    border: 2px solid var(--button_outline_color);
+    border-radius: var(--button_radius);
+    padding: 0.5em 1.3em;
+    background: var(--button_color);
+    color: black;
+    transform: translateY(-0.2em);
+    transition: transform 0.1s ease;
+  }
+  
+  button:hover .button_top {
+    /* Pull the button upwards when hovered */
+    transform: translateY(-0.33em);
+  }
+  
+  button:active .button_top {
+    /* Push the button downwards when pressed */
+    transform: translateY(0);
+  }
